@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; frame-src https: http:">
+<title>Pebble OS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="phone">
+  <div id="status"><span id="sTime">9:41</span><span id="sIcons"></span></div>
+  <div id="boot"><div class="logo"></div><p>Pebble</p></div>
+  <div id="lock"><div id="lTime"></div><div id="lDate"></div><div id="lHint">Swipe up to unlock</div></div>
+  <div id="home">
+    <div id="widget"><div id="wTime"></div><div id="wDate"></div></div>
+    <div id="grid"></div>
+    <div id="dock"></div>
+  </div>
+  <div id="appLayer"></div>
+  <div id="shade"></div>
+  <div id="homeBar"></div>
+  <div id="dim"></div>
+</div>
+<script src="os.js"></script>
+<script src="apps.js"></script>
+</body>
+</html>

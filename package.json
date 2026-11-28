@@ -1,0 +1,13 @@
+{
+  "name": "pebble-os",
+  "version": "1.0.0",
+  "description": "A tiny phone OS that runs in a window, built with Node.js and Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^45.5.0"
+  }
+}
